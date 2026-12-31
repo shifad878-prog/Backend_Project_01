@@ -1,0 +1,285 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.signup-page {
+    min-height: 100vh;
+    background: #f1f5ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.signup-container {
+    width: 100%;
+    max-width: 1250px;
+    min-height: 700px;
+    display: flex;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+}
+
+/* Left Side */
+
+.signup-left {
+    width: 50%;
+    background: linear-gradient(135deg, #061a45, #123d82);
+    color: white;
+    padding: 55px 45px;
+    display: flex;
+    flex-direction: column;
+}
+
+.store-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cart-icon {
+    font-size: 45px;
+}
+
+.store-logo h2 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.store-logo h2 span {
+    color: #ff9500;
+}
+
+.left-content {
+    margin-top: 65px;
+}
+
+.left-content h1 {
+    font-size: 53px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.left-content h1 span {
+    display: block;
+    color: #ff9500;
+}
+
+.left-content h3 {
+    margin-top: 25px;
+    font-size: 24px;
+}
+
+.shopping-image {
+    font-size: 150px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.left-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e0e7ff;
+    text-align: center;
+}
+
+/* Right Side */
+
+.signup-right {
+    width: 50%;
+    padding: 45px 65px;
+    text-align: center;
+}
+
+.user-icon {
+    font-size: 65px;
+    color: #123d82;
+}
+
+.signup-right h2 {
+    font-size: 38px;
+    font-weight: bold;
+    color: #0b2252;
+    margin-top: 10px;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #475569;
+    margin-bottom: 28px;
+}
+
+/* Input Fields */
+
+.input-group-custom {
+    display: flex;
+    align-items: center;
+    border: 2px solid #dce2ec;
+    border-radius: 12px;
+    padding: 0 20px;
+    margin-bottom: 17px;
+    height: 62px;
+    transition: 0.3s;
+}
+
+.input-group-custom:focus-within {
+    border-color: #ff9500;
+    box-shadow: 0 0 5px rgba(255,149,0,0.2);
+}
+
+.input-group-custom i {
+    font-size: 22px;
+    color: #26364f;
+    margin-right: 20px;
+}
+
+.input-group-custom input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    background: transparent;
+    color: #26364f;
+}
+
+.input-group-custom input::placeholder {
+    color: #7b8494;
+}
+
+/* Signup Button */
+
+/* .signup-btn {
+    width: 100%;
+    height: 65px;
+    background: #ff9500;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+} */
+
+.signup-btn i {
+    margin-right: 12px;
+}
+
+.signup-btn:hover {
+    background: #e78300;
+    transform: translateY(-2px);
+}
+
+/* Social Login */
+
+.or-text {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    color: #475569;
+    font-size: 16px;
+}
+
+.or-text span {
+    flex: 1;
+    height: 2px;
+    background: #dce2ec;
+}
+
+.social-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-buttons button {
+    flex: 1;
+    height: 55px;
+    background: white;
+    border: 2px solid #dce2ec;
+    border-radius: 12px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-buttons button:hover {
+    border-color: #ff9500;
+    background: #fff9f0;
+}
+
+.social-buttons i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.bi-google {
+    color: #db4437;
+}
+
+.bi-facebook {
+    color: #1877f2;
+}
+
+.login-text {
+    margin-top: 28px;
+    font-size: 17px;
+    color: #475569;
+}
+
+.login-text a {
+    color: #ff9500;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .signup-container {
+        flex-direction: column;
+    }
+
+    .signup-left,
+    .signup-right {
+        width: 100%;
+    }
+
+    .signup-left {
+        padding: 35px 25px;
+    }
+
+    .left-content {
+        margin-top: 35px;
+    }
+
+    .left-content h1 {
+        font-size: 38px;
+    }
+
+    .shopping-image {
+        font-size: 90px;
+    }
+
+    .signup-right {
+        padding: 35px 20px;
+    }
+
+    .signup-right h2 {
+        font-size: 30px;
+    }
+
+    .social-buttons {
+        flex-direction: column;
+    }
+}
