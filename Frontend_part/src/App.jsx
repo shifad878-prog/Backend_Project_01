@@ -7,19 +7,18 @@ import Navbar from "./components/Navbar";
 
 const App = () => {
   return (
-    <>
-      <BrowserRouter>
-        <Navbar />
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/signup" element={<Signup />} />
-          <Route path="/login" element={<Login />} />
+    <BrowserRouter basename="/Backend_Project_01">
+      <Navbar />
 
-        </Routes>
-      </BrowserRouter>,
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/signup" element={<Signup />} />
+        <Route path="/login" element={<Login />} />
+      </Routes>
 
-    </>
+    </BrowserRouter>
   )
 }
 
 export default App
+
